@@ -445,7 +445,10 @@
     
                 
             }
-            .article__header__btn{
+
+            // bottom see all button
+            .bottom__btn{
+                display: none;
                 @include variables.font2-josefin-sans;
                 font-weight: 400;
                 text-align: center;
@@ -455,10 +458,12 @@
                 cursor: pointer;
                 transition: .4s;
 
-                @include media.for-laptop{
+                @include media.for-mobile{
+                    display:  block;
                     font-size: 13px;
                     padding: 7px 30px;
                 }
+
 
                 
             }
