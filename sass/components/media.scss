@@ -1,0 +1,21 @@
+$media:(
+    "laptop":1280px,
+);
+
+@mixin for-laptop {
+    @media (max-width: map-get($media, "laptop")) {
+      @content;
+    }
+}
+
+@mixin for-tablet{
+  @media (max-width: 850px) {
+    @content;
+  }
+}
+
+@mixin for-mobile{
+  @media (max-width: 475px) {
+    @content;
+  }
+}

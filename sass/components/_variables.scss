@@ -1,0 +1,23 @@
+
+
+@mixin font1-alata{
+    font-family: "Alata", sans-serif;
+    font-style: normal;
+}
+
+@mixin font2-josefin-sans{
+    font-family: "Josefin Sans", sans-serif;
+    font-style: normal;
+}
+
+@mixin backgroundImg{
+   
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+$primary: hsl(0, 0%, 100%);
+$secondary: hsl(0, 0%, 0%);
+$tertiary: hsl(0, 0%, 85%);
+$tertiary-darker:rgb(140, 140, 140);
