@@ -209,8 +209,6 @@
        .about__sect{
         position: relative;
            display: flex;
-           width: 95%;
-           margin: auto;
            // media for laptop
            @include media.for-laptop{
                flex-direction: column;
@@ -221,8 +219,8 @@
                position: relative;
                background-image:url("../images/desktop/image-interactive.jpg");
                @include variables.backgroundImg;
-               width: 500px;
-               height: 300px;
+               width: 730px;
+               height: 500px;
                transform: translateX(15rem);
     
                 // media for laptop
@@ -239,7 +237,7 @@
                     height: 200px;
                 }
                
-           }
+            }
        
        
            .about__text{
@@ -291,8 +289,8 @@
                    }
                }
               
-           }
-       }
+            }
+        }
     
         // article section
        .article__section{

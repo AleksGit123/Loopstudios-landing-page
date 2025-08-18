@@ -203,8 +203,6 @@
 .main_tag .about__sect {
   position: relative;
   display: flex;
-  width: 95%;
-  margin: auto;
 }
 @media (max-width: 1280px) {
   .main_tag .about__sect {
@@ -219,8 +217,8 @@
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  width: 500px;
-  height: 300px;
+  width: 730px;
+  height: 500px;
   transform: translateX(15rem);
 }
 @media (max-width: 1280px) {
